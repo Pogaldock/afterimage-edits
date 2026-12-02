@@ -1,26 +1,26 @@
-# montage — 2026-12-01 06:05 UTC
+# montage — 2026-12-02 03:47 UTC
 
 
-## made (12, 174 on the site)
-- opium · Nico Moreno & Warface - 2 Be High (soundcloud) · 154.5 bpm · 15.53s · 15 cuts/4 moshed · 13103 KB
-- aero · Rack It Up [Premiered by Nico Moreno @ UMF Miami] (soundcloud) · 159.2 bpm · 13.56s · 13 cuts/0 moshed · 12408 KB
-- psych · CHRIS STASSY & Interplanetary Criminal - Dangerous ep - uts29 (soundcloud) · 135.2 bpm · 12.42s · 12 cuts/4 moshed · 11370 KB
-- free · Want My Love (soundcloud) · 142.8 bpm · 16.81s · 15 cuts/1 moshed · 15228 KB
-- war · Ancient Methods - Image Is My Commodity (soundcloud) · 128.5 bpm · 16.81s · 13 cuts/1 moshed · 15026 KB
-- digital · Holy Priest & Krowdexx - Bass Powah (soundcloud) · 159.2 bpm · 15.07s · 14 cuts/2 moshed · 13772 KB
-- datamosh · Dimitri K & The Dark Horror & Lekkerfaces & Satirized - Sacrifice Day (Official 2025 Anthem) (soundcloud) · 169.5 bpm · 14.16s · 18 cuts/1 moshed · 13026 KB
-- y2k · Premiere: VLACE, KSN - Vazilando [UNLOCKEDBCN005] (soundcloud) · 159.2 bpm · 15.07s · 14 cuts/4 moshed · 13725 KB
-- black · Gaskin x Ben Hemsley - If your girl only knew (soundcloud) · 132.8 bpm · 19.89s · 15 cuts/3 moshed · 17961 KB
-- mound · Amelie Lens - Activate (soundcloud) · 142.8 bpm · 13.45s · 12 cuts/1 moshed · 12392 KB
-- aero · Won't Look Back (Malugi's Hardcore Happiness Edit) (soundcloud) · 141.8 bpm · 13.54s · 12 cuts/3 moshed · 12051 KB
-- free · Dr. Rubinstein - 303 A.M. Eternal - UPPR 004 (soundcloud) · 139.8 bpm · 12.02s · 10 cuts/2 moshed · 9337 KB
+## made (14, 174 on the site)
+- digi · [UNRELEASED] Kyle Starkey - The Way It Is (soundcloud) · 142.8 bpm · 16.81s · 16 cuts/1 moshed · 15305 KB
+- digi · TNMN - MOVING BODY [RCKLSS014] PREMIERE (soundcloud) · 164.2 bpm · 13.15s · 15 cuts/4 moshed · 12009 KB
+- drain · Schlass - Drop Like A Earthquake (Crusherz Remix) (soundcloud) · 159.2 bpm · 13.56s · 16 cuts/2 moshed · 12311 KB
+- scene · Gonzi & Creeds - FULL POWER (Extended Mix) (soundcloud) · 159.2 bpm · 16.58s · 18 cuts/2 moshed · 14961 KB
+- sigil · Make Up Your Mind (soundcloud) · 128.5 bpm · 16.81s · 14 cuts/3 moshed · 13688 KB
+- techno · Cloudy f2f Nikolina Allein (soundcloud) · 158.0 bpm · 13.67s · 12 cuts/2 moshed · 12648 KB
+- punk · Don't Say A Word - Kander (SEMTEX Schranz EDIT) (soundcloud) · 154.5 bpm · 17.09s · 19 cuts/3 moshed · 15369 KB
+- black · Cheffy Bb & Yungster Jack - Trym Leaders (soundcloud) · 145.8 bpm · 11.53s · 10 cuts/2 moshed · 10332 KB
+- y2k · Symmetrik x BL3SS - We Don’t Have To (Clothes Off) (feat. Grace Bridie) OUT NOW ON ALL PLATFORMS (soundcloud) · 144.8 bpm · 16.58s · 16 cuts/2 moshed · 15052 KB
+- free · SLAVA FUNK! (soundcloud) · 138.0 bpm · 15.65s · 13 cuts/4 moshed · 14197 KB
+- death · Drop The Pressure (Malugi Edit) (soundcloud) · 146.8 bpm · 16.35s · 21 cuts/4 moshed · 14869 KB
+- riot · DART & Kyle Starkey - Feel It [RT004] (soundcloud) · 141.8 bpm · 11.85s · 11 cuts/1 moshed · 11007 KB
+- vapor · Mha Iri, YOZÉ - Takutam [WDYD010] (Out Now) (soundcloud) · 154.5 bpm · 12.43s · 9 cuts/0 moshed · 6816 KB
+- drone · Water (Extended Mix) (soundcloud) · 145.8 bpm · 14.82s · 20 cuts/3 moshed · 13548 KB
 
 ## skipped
-- witch: no track (soundcloud:no candidates; soundcloud:no candidates)
+- goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- free: no track (soundcloud:no candidates; soundcloud:no candidates)
 - punk: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- techno: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- punk: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- digi: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- opium: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- scene: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
