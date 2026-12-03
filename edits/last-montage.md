@@ -1,26 +1,26 @@
-# montage — 2026-12-02 03:47 UTC
+# montage — 2026-12-03 03:09 UTC
 
 
-## made (14, 174 on the site)
-- digi · [UNRELEASED] Kyle Starkey - The Way It Is (soundcloud) · 142.8 bpm · 16.81s · 16 cuts/1 moshed · 15305 KB
-- digi · TNMN - MOVING BODY [RCKLSS014] PREMIERE (soundcloud) · 164.2 bpm · 13.15s · 15 cuts/4 moshed · 12009 KB
-- drain · Schlass - Drop Like A Earthquake (Crusherz Remix) (soundcloud) · 159.2 bpm · 13.56s · 16 cuts/2 moshed · 12311 KB
-- scene · Gonzi & Creeds - FULL POWER (Extended Mix) (soundcloud) · 159.2 bpm · 16.58s · 18 cuts/2 moshed · 14961 KB
-- sigil · Make Up Your Mind (soundcloud) · 128.5 bpm · 16.81s · 14 cuts/3 moshed · 13688 KB
-- techno · Cloudy f2f Nikolina Allein (soundcloud) · 158.0 bpm · 13.67s · 12 cuts/2 moshed · 12648 KB
-- punk · Don't Say A Word - Kander (SEMTEX Schranz EDIT) (soundcloud) · 154.5 bpm · 17.09s · 19 cuts/3 moshed · 15369 KB
-- black · Cheffy Bb & Yungster Jack - Trym Leaders (soundcloud) · 145.8 bpm · 11.53s · 10 cuts/2 moshed · 10332 KB
-- y2k · Symmetrik x BL3SS - We Don’t Have To (Clothes Off) (feat. Grace Bridie) OUT NOW ON ALL PLATFORMS (soundcloud) · 144.8 bpm · 16.58s · 16 cuts/2 moshed · 15052 KB
-- free · SLAVA FUNK! (soundcloud) · 138.0 bpm · 15.65s · 13 cuts/4 moshed · 14197 KB
-- death · Drop The Pressure (Malugi Edit) (soundcloud) · 146.8 bpm · 16.35s · 21 cuts/4 moshed · 14869 KB
-- riot · DART & Kyle Starkey - Feel It [RT004] (soundcloud) · 141.8 bpm · 11.85s · 11 cuts/1 moshed · 11007 KB
-- vapor · Mha Iri, YOZÉ - Takutam [WDYD010] (Out Now) (soundcloud) · 154.5 bpm · 12.43s · 9 cuts/0 moshed · 6816 KB
-- drone · Water (Extended Mix) (soundcloud) · 145.8 bpm · 14.82s · 20 cuts/3 moshed · 13548 KB
+## made (13, 174 on the site)
+- free · KI/KI & Marlon Hoffstadt - Losing Control (soundcloud) · 147.8 bpm · 17.87s · 15 cuts/1 moshed · 16143 KB
+- psych · The Way It Is (ft. Lisa Moorish) (soundcloud) · 144.8 bpm · 16.58s · 13 cuts/0 moshed · 15110 KB
+- death · Schlass - Drop Like A Earthquake (Crusherz Remix) (soundcloud) · 159.2 bpm · 10.55s · 14 cuts/1 moshed · 8500 KB
+- punk · tekno tribe mental 2013 (soundcloud) · 180.0 bpm · 12.0s · 14 cuts/2 moshed · 10538 KB
+- alien · Una Hora Más (soundcloud) · 150.0 bpm · 14.4s · 13 cuts/4 moshed · 13086 KB
+- free · KI/KI - What's a Girl to Do in '25 (soundcloud) · 145.8 bpm · 14.82s · 13 cuts/5 moshed · 13507 KB
+- black · Charlotte de Witte feat. Comma Dee - The Heads That Know (Original Mix) (soundcloud) · 138.0 bpm · 15.65s · 17 cuts/2 moshed · 14249 KB
+- mound · Kyle Starkey - Tryting [Agrio Tracks] (soundcloud) · 139.8 bpm · 12.02s · 10 cuts/0 moshed · 11016 KB
+- death · YN Jay X Rio Da Yung Og- Sneaky Beat (soundcloud) · 131.0 bpm · 10.99s · 9 cuts/2 moshed · 10174 KB
+- alien · Black Out Days (Stay Away) – INSIDIA Hard Techno Remix [FREE DL] (soundcloud) · 158.0 bpm · 15.19s · 22 cuts/3 moshed · 13823 KB
+- free · Amelie Lens - Activate (soundcloud) · 142.8 bpm · 15.13s · 13 cuts/1 moshed · 13781 KB
+- riot · ARTBAT, KAS:ST & Losless - Pull Out (Original Mix) (soundcloud) · 127.8 bpm · 15.03s · 13 cuts/0 moshed · 13598 KB
+- free · Funk Tribu - Blue Summer (Original Mix) (soundcloud) · 153.2 bpm · 15.66s · 14 cuts/5 moshed · 14267 KB
 
 ## skipped
-- goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- free: no track (soundcloud:no candidates; soundcloud:no candidates)
-- punk: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- opium: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- scene: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- witch: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- digi: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- factory: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- scene: no track (soundcloud:no candidates)
+- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
