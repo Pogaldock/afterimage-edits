@@ -1,26 +1,26 @@
-# montage — 2026-12-04 04:44 UTC
+# montage — 2026-12-04 15:17 UTC
 
 
 ## made (13, 174 on the site)
-- digi · If You Want Me - Nico Moreno remix (soundcloud) · 150.0 bpm · 14.4s · 12 cuts/3 moshed · 13113 KB
-- sigil · Want My Love (soundcloud) · 142.8 bpm · 18.49s · 19 cuts/4 moshed · 15049 KB
-- punk · R 2 ME (soundcloud) · 183.0 bpm · 13.12s · 24 cuts/7 moshed · 12153 KB
-- psych · Holy Priest & Krowdexx - Bass Powah (soundcloud) · 159.2 bpm · 13.56s · 13 cuts/2 moshed · 12489 KB
-- punk · Rollercoaster - Ewan McVicar and DART (Unreleased - As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 15.46s · 15 cuts/3 moshed · 14093 KB
-- robot · The Prodigy - No Good (Marlon Hoffstadt's Rave Revival) (soundcloud) · 150.0 bpm · 17.6s · 22 cuts/2 moshed · 15637 KB
-- y2k · Symmetrik x BL3SS - We Don’t Have To (Clothes Off) (feat. Grace Bridie) OUT NOW ON ALL PLATFORMS (soundcloud) · 144.8 bpm · 16.58s · 21 cuts/2 moshed · 14597 KB
-- riot · [House] Irvin Turn - Make It Bounce | NOW ON SPOTIFY (soundcloud) · 127.8 bpm · 16.91s · 13 cuts/2 moshed · 15304 KB
-- mound · SPFDJ - The Hot In Psychotic (soundcloud) · 146.8 bpm · 16.35s · 15 cuts/3 moshed · 11411 KB
-- drain · Sullivan King x TRYM X GRAPHYT - RUMBLE (soundcloud) · 159.2 bpm · 13.56s · 13 cuts/3 moshed · 6873 KB
-- opium · New Beat Order, Seeko, Robbe, KROMA - Secret (soundcloud) · 159.2 bpm · 12.06s · 14 cuts/2 moshed · 11087 KB
-- hyper · YDWT (soundcloud) · 159.2 bpm · 15.07s · 13 cuts/0 moshed · 13820 KB
-- psych · Water (Extended Mix) (soundcloud) · 145.8 bpm · 14.82s · 13 cuts/2 moshed · 13376 KB
+- techno · [UNRELEASED] Kyle Starkey - The Way It Is (soundcloud) · 142.8 bpm · 15.13s · 11 cuts/0 moshed · 13415 KB
+- y2k · Phase Fatale - Desecrating Vows (BITE025) (soundcloud) · 132.8 bpm · 16.27s · 17 cuts/1 moshed · 14844 KB
+- punk · Anyma, Argy, Son Of Son - Voices in My Head (Amelie Lens Remix) (soundcloud) · 139.8 bpm · 15.46s · 13 cuts/2 moshed · 13970 KB
+- alien · Phase Fatale |  Reverse Fall (soundcloud) · 128.5 bpm · 14.94s · 11 cuts/1 moshed · 13220 KB
+- black · Electrify (soundcloud) · 139.8 bpm · 15.46s · 13 cuts/2 moshed · 14078 KB
+- robot · Gonzi & Creeds - FULL POWER (Extended Mix) (soundcloud) · 159.2 bpm · 13.56s · 16 cuts/2 moshed · 9375 KB
+- mound · Ben Hemsley x Gaskin - If Your Girl (soundcloud) · 131.8 bpm · 16.4s · 14 cuts/3 moshed · 13954 KB
+- drain · Dark Melodic Techno 2026 |  Underground Rave | Driving Techno |Loos My Mind | [FREE DOWNLOAD] (soundcloud) · 128.5 bpm · 16.81s · 14 cuts/4 moshed · 13573 KB
+- free · Rollercoaster - Ewan McVicar and DART (Unreleased- As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 15.46s · 13 cuts/2 moshed · 13993 KB
+- death · SLAVA FUNK! (soundcloud) · 138.0 bpm · 19.13s · 15 cuts/5 moshed · 16531 KB
+- goth · BAD BOY SOUND *hardtek/tribe* (soundcloud) · 159.2 bpm · 13.56s · 16 cuts/4 moshed · 12315 KB
+- free · Chris Liberator & Sterling Moss - Scum Like Us Like Acid (soundcloud) · 145.8 bpm · 16.47s · 17 cuts/4 moshed · 13953 KB
+- war · MIRA PA YA (soundcloud) · 159.2 bpm · 16.58s · 15 cuts/6 moshed · 15089 KB
 
 ## skipped
-- punk: no track (soundcloud:no candidates; soundcloud:no candidates)
-- y2k: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- drain: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- techno: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- scene: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- alien: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- drone: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- aero: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- crt: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- witch: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
