@@ -1,26 +1,26 @@
-# montage — 2026-12-15 23:40 UTC
+# montage — 2026-12-16 11:58 UTC
 
 
-## made (14, 174 on the site)
-- tech · [UNRELEASED] Kyle Starkey - The Way It Is (soundcloud) · 142.8 bpm · 18.49s · 18 cuts/1 moshed · 16566 KB
-- aero · Dilas -  174 milligrams of Tribe Tekno (soundcloud) · 173.8 bpm · 12.43s · 13 cuts/1 moshed · 11335 KB
-- free · Basswell & Onlynumbers - Lunar (soundcloud) · 153.2 bpm · 15.66s · 15 cuts/2 moshed · 14246 KB
-- scene · The Way It Is (ft. Lisa Moorish) (soundcloud) · 144.8 bpm · 16.58s · 13 cuts/3 moshed · 14815 KB
-- techno · KETTAMA - It Gets Better (Forever Mix) (Steel City Dance Discs) (soundcloud) · 139.8 bpm · 13.74s · 12 cuts/1 moshed · 12069 KB
-- techno · Una Hora Más (soundcloud) · 150.0 bpm · 11.2s · 10 cuts/1 moshed · 10257 KB
-- datamosh · Gonzi & Creeds - FULL POWER (Extended Mix) (soundcloud) · 159.2 bpm · 16.58s · 26 cuts/3 moshed · 13700 KB
-- y2k · Acid (soundcloud) · 150.0 bpm · 16.0s · 16 cuts/2 moshed · 9394 KB
-- death · Charlotte de Witte feat. Comma Dee - The Heads That Know (Original Mix) (soundcloud) · 138.0 bpm · 15.65s · 13 cuts/4 moshed · 14009 KB
-- robot · Ben Hemsley x Gaskin - If Your Girl (soundcloud) · 131.8 bpm · 12.75s · 10 cuts/1 moshed · 9722 KB
-- tech · Loca (soundcloud) · 150.0 bpm · 12.8s · 14 cuts/1 moshed · 11564 KB
-- hyper · Slow Burner (soundcloud) · 135.2 bpm · 19.52s · 16 cuts/3 moshed · 17558 KB
-- crt · Drop The Pressure (Malugi Edit) (soundcloud) · 146.8 bpm · 17.99s · 22 cuts/3 moshed · 16126 KB
-- punk · Schlass & Vortek's - Bring Me GTA (soundcloud) · 159.2 bpm · 16.58s · 21 cuts/2 moshed · 15111 KB
+## made (10, 174 on the site)
+- alien · KETTAMA - Man With a Second Face (soundcloud) · 138.0 bpm · 15.65s · 13 cuts/2 moshed · 14180 KB
+- witch · KETTAMA & Ewan McVicar - Take Me Away (Unreleased) (soundcloud) · 138.8 bpm · 15.57s · 13 cuts/5 moshed · 14246 KB
+- vapor · Holy Priest & Krowdexx - Bass Powah (soundcloud) · 159.2 bpm · 16.58s · 20 cuts/2 moshed · 13401 KB
+- free · The Prodigy - No Good (Marlon Hoffstadt's Rave Revival) (soundcloud) · 150.0 bpm · 14.4s · 12 cuts/3 moshed · 13179 KB
+- goth · Symmetrik x BL3SS - We Don’t Have To (Clothes Off) (feat. Grace Bridie) OUT NOW ON ALL PLATFORMS (soundcloud) · 144.8 bpm · 11.61s · 16 cuts/3 moshed · 10679 KB
+- alien · Dimitri K, The Dark Horror, Kili, KEMAL, MC Robs - Sacrifice Day (Sacrifice Day 2026 anthem) (soundcloud) · 169.5 bpm · 12.74s · 14 cuts/2 moshed · 11755 KB
+- drain · Be My Lover (soundcloud) · 144.8 bpm · 14.92s · 12 cuts/1 moshed · 13619 KB
+- free · On the floor hardtek x Concorde plane (soundcloud) · 116.2 bpm · 20.64s · 17 cuts/2 moshed · 18599 KB
+- vapor · PUSH UP x RAVE MOZART: HARD PSY/TECHNO MASHUP (soundcloud) · 159.2 bpm · 16.58s · 17 cuts/5 moshed · 15046 KB
+- free · Kyle Starkey - Do You Love (soundcloud) · 142.8 bpm · 15.13s · 12 cuts/2 moshed · 13777 KB
 
 ## skipped
+- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- digi: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- punk: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- mound: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- scene: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- free: no track (soundcloud:no candidates; soundcloud:ERROR: [soundcloud] samuel-moriero/djsm-samuel-moriero-emergency: Unable to download JSON metadata: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>); soundcloud:no candidates; soundcloud:no candidates)
-- opium: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
