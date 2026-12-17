@@ -1,26 +1,26 @@
-# montage — 2026-12-16 21:27 UTC
+# montage — 2026-12-17 01:58 UTC
 
 
-## made (16, 174 on the site)
-- scene · Phase Fatale - Desecrating Vows (BITE025) (soundcloud) · 132.8 bpm · 16.27s · 16 cuts/1 moshed · 14865 KB
-- techno · TNMN - MOVING BODY [RCKLSS014] PREMIERE (soundcloud) · 164.2 bpm · 11.69s · 11 cuts/1 moshed · 10737 KB
-- riot · DART & NewTone - Feel The Pressure [RT007] (soundcloud) · 141.8 bpm · 13.54s · 14 cuts/2 moshed · 12275 KB
-- free · CHRIS STASSY & Interplanetary Criminal - Dangerous ep - uts29 (soundcloud) · 135.2 bpm · 15.97s · 16 cuts/2 moshed · 13560 KB
-- robot · Una Hora Más (soundcloud) · 150.0 bpm · 17.6s · 21 cuts/3 moshed · 16066 KB
-- drain · Disparate Youth (Marlon Hoffstadt Edit) (soundcloud) · 151.0 bpm · 11.13s · 10 cuts/1 moshed · 10320 KB
-- death · Partiboi69 x KETTAMA - Pumpin (Extended) (soundcloud) · 139.8 bpm · 15.46s · 13 cuts/5 moshed · 14123 KB
-- scene · Mischluft - Get It (soundcloud) · 145.8 bpm · 14.82s · 13 cuts/2 moshed · 13475 KB
-- free · Rollercoaster - Ewan McVicar and DART (Unreleased - As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 18.89s · 17 cuts/5 moshed · 17029 KB
-- riot · B2_Fky_The CB radio (soundcloud) · 159.2 bpm · 16.58s · 18 cuts/1 moshed · 15069 KB
-- digi · Dimitri K & The Dark Horror & Lekkerfaces & Satirized - Sacrifice Day (Official 2025 Anthem) (soundcloud) · 169.5 bpm · 14.16s · 14 cuts/3 moshed · 12648 KB
-- opium · Rollercoaster - Ewan McVicar and DART (Unreleased- As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 18.89s · 18 cuts/1 moshed · 17012 KB
-- hyper · RYX - Alles Brennt (Nachtigaller Remix) (soundcloud) · 154.5 bpm · 15.53s · 18 cuts/2 moshed · 13755 KB
-- black · Peur Bleue 04 A1 Johnny Stechinno (soundcloud) · 169.5 bpm · 14.16s · 14 cuts/2 moshed · 12707 KB
-- mound · DART & Kyle Starkey - Feel It [RT004] (soundcloud) · 141.8 bpm · 16.93s · 13 cuts/5 moshed · 15411 KB
-- robot · Won't Look Back (Malugi's Hardcore Happiness Edit) (soundcloud) · 141.8 bpm · 16.93s · 14 cuts/4 moshed · 14738 KB
+## made (13, 174 on the site)
+- witch · Kyle Starkey, Kara Okay – I Believe [TNT038] (soundcloud) · 142.8 bpm · 15.13s · 13 cuts/0 moshed · 13585 KB
+- psych · skinny love (soundcloud) · 127.8 bpm · 13.15s · 11 cuts/3 moshed · 12076 KB
+- robot · Gonzi & Creeds - FULL POWER (Extended Mix) (soundcloud) · 159.2 bpm · 10.55s · 15 cuts/0 moshed · 9626 KB
+- tech · Mischluft - New Funk (soundcloud) · 145.8 bpm · 16.47s · 22 cuts/3 moshed · 14867 KB
+- factory · ALARICO - GALINA (FREE DL) (soundcloud) · 142.8 bpm · 16.81s · 13 cuts/1 moshed · 15357 KB
+- aero · Krowdexx & Dimitri K - IN ANOTHER LIFE (soundcloud) · 132.8 bpm · 14.46s · 12 cuts/3 moshed · 13045 KB
+- mound · Ben Hemsley x Gaskin - If Your Girl (soundcloud) · 131.8 bpm · 12.75s · 12 cuts/1 moshed · 10836 KB
+- hyper · Rollercoaster - Ewan McVicar and DART (Unreleased - As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 15.46s · 14 cuts/1 moshed · 11650 KB
+- vapor · ❤️‍🔥🦖 MDEMIXXE 2025 ACID + HARD TECHNO MIX: YÅ - Come On Venoms (soundcloud) · 180.0 bpm · 12.0s · 18 cuts/2 moshed · 10893 KB
+- alien · Fionn Curran - Give Me Luv (Reboot Records IRE) (soundcloud) · 134.2 bpm · 12.51s · 13 cuts/1 moshed · 8518 KB
+- opium · Drop The Pressure (Malugi Edit) (soundcloud) · 146.8 bpm · 16.35s · 16 cuts/2 moshed · 14726 KB
+- free · Schlass & Vortek's - Bring Me GTA (soundcloud) · 159.2 bpm · 13.56s · 13 cuts/4 moshed · 12340 KB
+- death · Water (Extended Mix) (soundcloud) · 145.8 bpm · 14.82s · 15 cuts/1 moshed · 13586 KB
 
 ## skipped
-- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- punk: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- digital: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- crt: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- techno: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- vapor: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- drone: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
