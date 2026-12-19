@@ -1,26 +1,26 @@
-# montage — 2026-12-19 17:21 UTC
+# montage — 2026-12-19 21:40 UTC
 
 
-## made (10, 174 on the site)
-- digi · B1. Ancient Methods - Seers Turned To Voyeurs (soundcloud) · 127.0 bpm · 17.01s · 13 cuts/1 moshed · 14925 KB
-- alien · [UNRELEASED] Kyle Starkey - The Way It Is (soundcloud) · 142.8 bpm · 18.49s · 15 cuts/4 moshed · 16635 KB
-- scene · ALARICO - BEFORE WE KNEW (soundcloud) · 139.8 bpm · 12.02s · 11 cuts/2 moshed · 11041 KB
-- digi · I Wanna Go Bang (soundcloud) · 155.5 bpm · 15.43s · 21 cuts/2 moshed · 14056 KB
-- datamosh · KETTAMA - Man With a Second Face (soundcloud) · 138.0 bpm · 13.91s · 12 cuts/1 moshed · 10068 KB
-- hyper · Partiboi69 x KETTAMA - Pumpin (Extended) (soundcloud) · 139.8 bpm · 13.74s · 11 cuts/1 moshed · 12392 KB
-- punk · Krowdexx & Dimitri K - IN ANOTHER LIFE (soundcloud) · 132.8 bpm · 16.27s · 13 cuts/3 moshed · 14779 KB
-- opium · 999999999 & LYNSY - Trip On Acid (soundcloud) · 154.5 bpm · 13.98s · 19 cuts/1 moshed · 12745 KB
-- free · Kyle Starkey - Tryting [Agrio Tracks] (soundcloud) · 139.8 bpm · 15.46s · 14 cuts/0 moshed · 13885 KB
-- mound · Rebekah - Black Seed (soundcloud) · 127.8 bpm · 15.03s · 11 cuts/2 moshed · 8996 KB
+## made (12, 174 on the site)
+- aero · KI/KI & Marlon Hoffstadt - Losing Control (soundcloud) · 147.8 bpm · 14.62s · 24 cuts/2 moshed · 13286 KB
+- techno · Phase Fatale - Desecrating Vows (BITE025) (soundcloud) · 132.8 bpm · 19.89s · 20 cuts/3 moshed · 17957 KB
+- hyper · Anyma, Argy, Son Of Son - Voices in My Head (Amelie Lens Remix) (soundcloud) · 139.8 bpm · 17.17s · 15 cuts/3 moshed · 15532 KB
+- vapor · so soaked techno (soundcloud) · 150.0 bpm · 12.8s · 11 cuts/3 moshed · 11664 KB
+- digital · Rollercoaster - Ewan McVicar and DART (Unreleased- As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 18.89s · 18 cuts/0 moshed · 14927 KB
+- y2k · Now You're Gone (Viral Acid Techno Remix) (soundcloud) · 159.2 bpm · 12.06s · 11 cuts/2 moshed · 11099 KB
+- y2k · ❤️‍🔥🦖 MDEMIXXE 2025 ACID + HARD TECHNO MIX: YÅ - Come On Venoms (soundcloud) · 180.0 bpm · 9.33s · 13 cuts/2 moshed · 8425 KB
+- psych · SLAVA FUNK! (soundcloud) · 138.0 bpm · 19.13s · 18 cuts/2 moshed · 17178 KB
+- riot · Amelie Lens - Activate (soundcloud) · 142.8 bpm · 18.49s · 18 cuts/3 moshed · 16701 KB
+- crt · DART & Kyle Starkey - Feel It [RT004] (soundcloud) · 141.8 bpm · 18.62s · 22 cuts/3 moshed · 16888 KB
+- scene · Mha Iri, YOZÉ - Takutam [WDYD010] (Out Now) (soundcloud) · 154.5 bpm · 17.09s · 15 cuts/0 moshed · 15554 KB
+- sigil · Won't Look Back (Malugi's Hardcore Happiness Edit) (soundcloud) · 141.8 bpm · 13.54s · 12 cuts/2 moshed · 12289 KB
 
 ## skipped
-- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- opium: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- digi: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- drain: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- factory: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- black: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- scene: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- mound: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - witch: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- opium: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
