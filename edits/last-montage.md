@@ -1,26 +1,26 @@
-# montage — 2026-12-19 09:38 UTC
+# montage — 2026-12-19 17:21 UTC
 
 
-## made (7, 174 on the site)
-- scene · Dilas -  174 milligrams of Tribe Tekno (soundcloud) · 173.8 bpm · 15.19s · 16 cuts/4 moshed · 13510 KB
-- punk · Vlace, KSN - Drop The Gun (soundcloud) · 159.2 bpm · 15.07s · 18 cuts/3 moshed · 13762 KB
-- witch · KETTAMA - It Gets Better (Forever Mix) (Steel City Dance Discs) (soundcloud) · 139.8 bpm · 13.74s · 12 cuts/2 moshed · 10790 KB
-- free · B2_Fky_The CB radio (soundcloud) · 159.2 bpm · 15.07s · 17 cuts/3 moshed · 13884 KB
-- scene · DART & Kyle Starkey - Feel It [RT004] (soundcloud) · 141.8 bpm · 11.85s · 11 cuts/2 moshed · 10757 KB
-- drone · Fionn Curran - Give Me Luv (Reboot Records IRE) (soundcloud) · 134.2 bpm · 17.88s · 17 cuts/3 moshed · 16185 KB
-- death · Won't Look Back (Malugi's Hardcore Happiness Edit) (soundcloud) · 141.8 bpm · 15.24s · 14 cuts/4 moshed · 13754 KB
+## made (10, 174 on the site)
+- digi · B1. Ancient Methods - Seers Turned To Voyeurs (soundcloud) · 127.0 bpm · 17.01s · 13 cuts/1 moshed · 14925 KB
+- alien · [UNRELEASED] Kyle Starkey - The Way It Is (soundcloud) · 142.8 bpm · 18.49s · 15 cuts/4 moshed · 16635 KB
+- scene · ALARICO - BEFORE WE KNEW (soundcloud) · 139.8 bpm · 12.02s · 11 cuts/2 moshed · 11041 KB
+- digi · I Wanna Go Bang (soundcloud) · 155.5 bpm · 15.43s · 21 cuts/2 moshed · 14056 KB
+- datamosh · KETTAMA - Man With a Second Face (soundcloud) · 138.0 bpm · 13.91s · 12 cuts/1 moshed · 10068 KB
+- hyper · Partiboi69 x KETTAMA - Pumpin (Extended) (soundcloud) · 139.8 bpm · 13.74s · 11 cuts/1 moshed · 12392 KB
+- punk · Krowdexx & Dimitri K - IN ANOTHER LIFE (soundcloud) · 132.8 bpm · 16.27s · 13 cuts/3 moshed · 14779 KB
+- opium · 999999999 & LYNSY - Trip On Acid (soundcloud) · 154.5 bpm · 13.98s · 19 cuts/1 moshed · 12745 KB
+- free · Kyle Starkey - Tryting [Agrio Tracks] (soundcloud) · 139.8 bpm · 15.46s · 14 cuts/0 moshed · 13885 KB
+- mound · Rebekah - Black Seed (soundcloud) · 127.8 bpm · 15.03s · 11 cuts/2 moshed · 8996 KB
 
 ## skipped
-- digi: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- punk: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- witch: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - drain: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- mound: no track (soundcloud:no candidates; soundcloud:no candidates)
-- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- techno: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- drone: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- factory: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- black: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- witch: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
