@@ -1,26 +1,24 @@
-# montage — 2026-12-20 19:34 UTC
+# montage — 2026-12-21 01:21 UTC
 
 
-## made (12, 174 on the site)
-- psych · Ben Hemsley - Angel (soundcloud) · 139.8 bpm · 12.02s · 12 cuts/2 moshed · 11159 KB
-- robot · CHRIS STASSY & Interplanetary Criminal - Dangerous ep - uts29 (soundcloud) · 135.2 bpm · 12.42s · 12 cuts/2 moshed · 10388 KB
-- weird · tekno tribe mental 2013 (soundcloud) · 180.0 bpm · 14.67s · 19 cuts/3 moshed · 13425 KB
-- digi · Una Hora Más (soundcloud) · 150.0 bpm · 14.4s · 25 cuts/2 moshed · 13028 KB
-- scene · Partiboi69 x KETTAMA - Pumpin (Extended) (soundcloud) · 139.8 bpm · 18.89s · 17 cuts/5 moshed · 17116 KB
-- hyper · Acid (soundcloud) · 150.0 bpm · 16.0s · 14 cuts/4 moshed · 14289 KB
-- aero · Mischluft & David Löhlein (feat. Irgu) - Que Tipazo (soundcloud) · 150.0 bpm · 12.8s · 14 cuts/2 moshed · 9054 KB
-- goth · Rollercoaster - Ewan McVicar and DART (Unreleased- As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 12.02s · 7 cuts/0 moshed · 11161 KB
-- alien · Now You're Gone (Viral Acid Techno Remix) (soundcloud) · 159.2 bpm · 13.56s · 12 cuts/2 moshed · 12447 KB
-- free · MIRA PA YA (soundcloud) · 159.2 bpm · 10.55s · 11 cuts/1 moshed · 9680 KB
-- witch · Drop The Pressure (Malugi Edit) (soundcloud) · 146.8 bpm · 16.35s · 14 cuts/2 moshed · 13615 KB
-- punk · Water (Extended Mix) (soundcloud) · 145.8 bpm · 11.53s · 16 cuts/4 moshed · 10601 KB
+## made (11, 174 on the site)
+- drain · [UNRELEASED] Kyle Starkey - The Way It Is (soundcloud) · 142.8 bpm · 11.77s · 11 cuts/2 moshed · 10916 KB
+- psych · KI/KI & Marlon Hoffstadt - Losing Control (soundcloud) · 147.8 bpm · 16.24s · 21 cuts/5 moshed · 14590 KB
+- y2k · SAMBA DE JANEIRO BUT HARDER - HOLY PRIEST (soundcloud) · 160.2 bpm · 11.98s · 11 cuts/3 moshed · 11079 KB
+- death · The Way It Is (ft. Lisa Moorish) (soundcloud) · 144.8 bpm · 18.24s · 16 cuts/3 moshed · 16623 KB
+- robot · KI/KI - What's a Girl to Do in '25 (soundcloud) · 145.8 bpm · 14.82s · 12 cuts/1 moshed · 13626 KB
+- analog · Tame Impala, JENNIE - Dracula (Trym Remix) (soundcloud) · 147.8 bpm · 14.62s · 15 cuts/3 moshed · 12570 KB
+- free · Holy Priest & Krowdexx - Bass Powah (soundcloud) · 159.2 bpm · 13.56s · 14 cuts/1 moshed · 12353 KB
+- punk · Ben Hemsley x Gaskin - If Your Girl (soundcloud) · 131.8 bpm · 16.4s · 12 cuts/1 moshed · 14947 KB
+- free · Acidcore Track III (  on Acid & Mental 05  ) (soundcloud) · 150.0 bpm · 16.0s · 22 cuts/1 moshed · 12713 KB
+- free · Symmetrik x BL3SS - We Don’t Have To (Clothes Off) (feat. Grace Bridie) OUT NOW ON ALL PLATFORMS (soundcloud) · 144.8 bpm · 14.92s · 12 cuts/1 moshed · 13687 KB
+- vapor · One Mind (Original Mix) (soundcloud) · 139.8 bpm · 12.02s · 10 cuts/0 moshed · 5717 KB
 
 ## skipped
-- scene: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- y2k: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- mound: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- alien: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- aero: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- mound: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
