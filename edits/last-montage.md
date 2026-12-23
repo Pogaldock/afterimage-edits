@@ -1,26 +1,26 @@
-# montage — 2026-12-23 10:43 UTC
+# montage — 2026-12-23 19:20 UTC
 
 
-## made (15, 174 on the site)
-- drone · Dilas -  174 milligrams of Tribe Tekno (soundcloud) · 173.8 bpm · 15.19s · 16 cuts/2 moshed · 13620 KB
-- free · Shlømo - Dodge This [POSS002] (soundcloud) · 142.8 bpm · 15.13s · 12 cuts/4 moshed · 13765 KB
-- sigil · La Tribecore D'Alice (soundcloud) · 178.2 bpm · 13.46s · 21 cuts/3 moshed · 12429 KB
-- aero · SLAVA FUNK! 2.0 (soundcloud) · 138.8 bpm · 19.03s · 15 cuts/2 moshed · 17164 KB
-- hyper · Want My Love (soundcloud) · 142.8 bpm · 15.13s · 15 cuts/1 moshed · 13103 KB
-- psych · KETTAMA - It Gets Better (Forever Mix) (Steel City Dance Discs) (soundcloud) · 139.8 bpm · 15.46s · 12 cuts/0 moshed · 14089 KB
-- punk · Gonzi & Creeds - FULL POWER (Extended Mix) (soundcloud) · 159.2 bpm · 12.06s · 12 cuts/2 moshed · 11203 KB
-- free · KETTAMA & Ewan McVicar - Take Me Away (Unreleased) (soundcloud) · 138.8 bpm · 13.84s · 11 cuts/2 moshed · 6874 KB
-- alien · Krowdexx & Dimitri K - IN ANOTHER LIFE (soundcloud) · 132.8 bpm · 14.46s · 11 cuts/3 moshed · 13259 KB
-- psych · Robbe, Seeko, New Beat Order, KROMA - Bubblegum Bitch (soundcloud) · 180.0 bpm · 10.67s · 12 cuts/3 moshed · 9538 KB
-- witch · Dr. Rubinstein - No Brainer - UPPR 004 (soundcloud) · 147.8 bpm · 14.62s · 16 cuts/2 moshed · 13465 KB
-- scene · 999999999 & LYNSY - Trip On Acid (soundcloud) · 154.5 bpm · 17.09s · 27 cuts/3 moshed · 15441 KB
-- robot · Dimitri K, The Dark Horror, Kili, KEMAL, MC Robs - Sacrifice Day (Sacrifice Day 2026 anthem) (soundcloud) · 169.5 bpm · 12.74s · 15 cuts/3 moshed · 11753 KB
-- y2k · MIRA PA YA (soundcloud) · 159.2 bpm · 13.56s · 16 cuts/1 moshed · 12480 KB
-- free · Water (Extended Mix) (soundcloud) · 145.8 bpm · 14.82s · 11 cuts/4 moshed · 13585 KB
+## made (13, 174 on the site)
+- free · SAMBA DE JANEIRO BUT HARDER - HOLY PRIEST (soundcloud) · 160.2 bpm · 13.48s · 16 cuts/2 moshed · 12412 KB
+- psych · BAD BUNNY - CAFE CON RON (NO ROMEO SCHRANZ EDIT) [FREE DL] (soundcloud) · 159.2 bpm · 15.07s · 16 cuts/3 moshed · 13841 KB
+- analog · Mischluft - New Funk (soundcloud) · 145.8 bpm · 11.53s · 10 cuts/0 moshed · 10713 KB
+- death · R 2 ME (soundcloud) · 183.0 bpm · 11.8s · 16 cuts/2 moshed · 10766 KB
+- sigil · Cloudy f2f Nikolina Allein (soundcloud) · 158.0 bpm · 13.67s · 13 cuts/1 moshed · 12566 KB
+- crt · KETTAMA & Ewan McVicar - Take Me Away (Unreleased) (soundcloud) · 138.8 bpm · 13.84s · 12 cuts/2 moshed · 12638 KB
+- free · Funk Tribu - Hold On (Extended Mix) (soundcloud) · 144.8 bpm · 14.92s · 17 cuts/3 moshed · 13440 KB
+- punk · Ben Hemsley x Gaskin - If Your Girl (soundcloud) · 131.8 bpm · 20.04s · 17 cuts/2 moshed · 17996 KB
+- death · Rollercoaster - Ewan McVicar and DART (Unreleased- As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 15.46s · 14 cuts/1 moshed · 14128 KB
+- hyper · Sash! - Adelante (YITRAX Schranz Rework) (soundcloud) · 158.0 bpm · 13.67s · 18 cuts/0 moshed · 12574 KB
+- scene · FANTASM - BURN THE FLOOR [RCKLSS017] (soundcloud) · 159.2 bpm · 16.58s · 26 cuts/3 moshed · 9215 KB
+- goth · DART & Kyle Starkey - Feel It [RT004] (soundcloud) · 141.8 bpm · 11.85s · 12 cuts/2 moshed · 10887 KB
+- black · Gaskin x Ben Hemsley - If your girl only knew (soundcloud) · 132.8 bpm · 16.27s · 17 cuts/2 moshed · 14749 KB
 
 ## skipped
-- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- mound: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - vapor: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- tech: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- techno: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
