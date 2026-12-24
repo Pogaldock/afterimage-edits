@@ -1,26 +1,26 @@
-# montage — 2026-12-23 19:20 UTC
+# montage — 2026-12-24 01:45 UTC
 
 
 ## made (13, 174 on the site)
-- free · SAMBA DE JANEIRO BUT HARDER - HOLY PRIEST (soundcloud) · 160.2 bpm · 13.48s · 16 cuts/2 moshed · 12412 KB
-- psych · BAD BUNNY - CAFE CON RON (NO ROMEO SCHRANZ EDIT) [FREE DL] (soundcloud) · 159.2 bpm · 15.07s · 16 cuts/3 moshed · 13841 KB
-- analog · Mischluft - New Funk (soundcloud) · 145.8 bpm · 11.53s · 10 cuts/0 moshed · 10713 KB
-- death · R 2 ME (soundcloud) · 183.0 bpm · 11.8s · 16 cuts/2 moshed · 10766 KB
-- sigil · Cloudy f2f Nikolina Allein (soundcloud) · 158.0 bpm · 13.67s · 13 cuts/1 moshed · 12566 KB
-- crt · KETTAMA & Ewan McVicar - Take Me Away (Unreleased) (soundcloud) · 138.8 bpm · 13.84s · 12 cuts/2 moshed · 12638 KB
-- free · Funk Tribu - Hold On (Extended Mix) (soundcloud) · 144.8 bpm · 14.92s · 17 cuts/3 moshed · 13440 KB
-- punk · Ben Hemsley x Gaskin - If Your Girl (soundcloud) · 131.8 bpm · 20.04s · 17 cuts/2 moshed · 17996 KB
-- death · Rollercoaster - Ewan McVicar and DART (Unreleased- As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 15.46s · 14 cuts/1 moshed · 14128 KB
-- hyper · Sash! - Adelante (YITRAX Schranz Rework) (soundcloud) · 158.0 bpm · 13.67s · 18 cuts/0 moshed · 12574 KB
-- scene · FANTASM - BURN THE FLOOR [RCKLSS017] (soundcloud) · 159.2 bpm · 16.58s · 26 cuts/3 moshed · 9215 KB
-- goth · DART & Kyle Starkey - Feel It [RT004] (soundcloud) · 141.8 bpm · 11.85s · 12 cuts/2 moshed · 10887 KB
-- black · Gaskin x Ben Hemsley - If your girl only knew (soundcloud) · 132.8 bpm · 16.27s · 17 cuts/2 moshed · 14749 KB
+- digital · [UNRELEASED] Kyle Starkey - The Way It Is (soundcloud) · 142.8 bpm · 16.81s · 13 cuts/3 moshed · 15426 KB
+- free · KI/KI & Marlon Hoffstadt - Losing Control (soundcloud) · 147.8 bpm · 11.37s · 8 cuts/3 moshed · 10376 KB
+- riot · Ben Hemsley - Angel (soundcloud) · 139.8 bpm · 15.46s · 14 cuts/1 moshed · 13631 KB
+- mound · Disparate Youth (Marlon Hoffstadt Edit) (soundcloud) · 151.0 bpm · 15.89s · 17 cuts/1 moshed · 12186 KB
+- aero · KI/KI - What's a Girl to Do in '25 (soundcloud) · 145.8 bpm · 16.47s · 20 cuts/3 moshed · 14947 KB
+- punk · Krowdexx & Dimitri K - IN ANOTHER LIFE (soundcloud) · 132.8 bpm · 16.27s · 13 cuts/0 moshed · 14691 KB
+- war · SKEPTA X FIONN CURRAN (soundcloud) · 142.8 bpm · 18.49s · 18 cuts/4 moshed · 16504 KB
+- punk · Robbe, Seeko, New Beat Order, KROMA - Bubblegum Bitch (soundcloud) · 180.0 bpm · 14.67s · 18 cuts/3 moshed · 13417 KB
+- tech · The Prodigy - No Good (Marlon Hoffstadt's Rave Revival) (soundcloud) · 150.0 bpm · 14.4s · 16 cuts/1 moshed · 13159 KB
+- techno · Chrome thunder, sparks ignite ✅ by Dusty Strings  Rockabilly Industrial techno (soundcloud) · 127.8 bpm · 16.91s · 14 cuts/1 moshed · 15176 KB
+- robot · Chris Liberator & Sterling Moss With Rackitt - Croydon Girl (soundcloud) · 144.8 bpm · 11.61s · 8 cuts/1 moshed · 10704 KB
+- scene · BODY HEAT (soundcloud) · 131.8 bpm · 18.22s · 16 cuts/2 moshed · 16519 KB
+- black · New Beat Order, Seeko, Robbe, KROMA - Secret (soundcloud) · 159.2 bpm · 12.06s · 10 cuts/2 moshed · 11087 KB
 
 ## skipped
-- riot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- vapor: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- tech: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- techno: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- scene: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- digi: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
