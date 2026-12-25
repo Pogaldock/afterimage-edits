@@ -1,26 +1,26 @@
-# montage — 2026-12-24 19:07 UTC
+# montage — 2026-12-25 01:37 UTC
 
 
 ## made (11, 174 on the site)
-- riot · KI/KI & Marlon Hoffstadt - Losing Control (soundcloud) · 147.8 bpm · 17.87s · 22 cuts/3 moshed · 16154 KB
-- crt · Anyma, Argy, Son Of Son - Voices in My Head (Amelie Lens Remix) (soundcloud) · 139.8 bpm · 15.46s · 13 cuts/3 moshed · 13485 KB
-- witch · SAMBA DE JANEIRO BUT HARDER - HOLY PRIEST (soundcloud) · 160.2 bpm · 13.48s · 12 cuts/1 moshed · 12344 KB
-- robot · Disparate Youth (Marlon Hoffstadt Edit) (soundcloud) · 151.0 bpm · 12.72s · 18 cuts/1 moshed · 10062 KB
-- drone · Mischluft & David Löhlein (feat. Irgu) - Que Tipazo (soundcloud) · 150.0 bpm · 12.8s · 12 cuts/2 moshed · 10610 KB
-- free · Me gustas tu (Funk Tribu Edit) (soundcloud) · 145.8 bpm · 14.82s · 14 cuts/3 moshed · 13441 KB
-- y2k · ❤️‍🔥🦖 MDEMIXXE 2025 ACID + HARD TECHNO MIX: YÅ - Come On Venoms (soundcloud) · 180.0 bpm · 14.67s · 23 cuts/5 moshed · 13207 KB
-- war · Sara Landry - GIRLBOSS (soundcloud) · 159.2 bpm · 13.56s · 18 cuts/4 moshed · 12319 KB
-- vapor · DART & Kyle Starkey - Feel It [RT004] (soundcloud) · 141.8 bpm · 11.85s · 11 cuts/1 moshed · 10825 KB
-- psych · Kyle Starkey - Do You Love (soundcloud) · 142.8 bpm · 13.45s · 11 cuts/1 moshed · 12398 KB
-- death · Won't Look Back (Malugi's Hardcore Happiness Edit) (soundcloud) · 141.8 bpm · 15.24s · 11 cuts/3 moshed · 13851 KB
+- hyper · DJ Hyperactive X Peter Fox - Wide Open Remix | Techno Mash Up (soundcloud) · 150.0 bpm · 11.2s · 10 cuts/3 moshed · 10418 KB
+- alien · Fky Tapage Nocturne 09 D1 (soundcloud) · 159.2 bpm · 15.07s · 18 cuts/0 moshed · 13599 KB
+- black · TNMN - MOVING BODY [RCKLSS014] PREMIERE (soundcloud) · 164.2 bpm · 16.07s · 15 cuts/6 moshed · 14640 KB
+- punk · Kyle Starkey, Kara Okay – I Believe [TNT038] (soundcloud) · 142.8 bpm · 15.13s · 13 cuts/4 moshed · 13018 KB
+- analog · KETTAMA & Ewan McVicar - Take Me Away (Unreleased) (soundcloud) · 138.8 bpm · 15.57s · 14 cuts/1 moshed · 13702 KB
+- robot · I KISSED A GIRL (and i liked it) INDUSTRIAL TECHNO EDIT by VXLR [FREE DOWNLOAD] (soundcloud) · 159.2 bpm · 15.07s · 16 cuts/3 moshed · 13558 KB
+- scene · Funk Tribu - Hold On (Extended Mix) (soundcloud) · 144.8 bpm · 16.58s · 17 cuts/3 moshed · 15118 KB
+- punk · Kyle Starkey - Tryting [Agrio Tracks] (soundcloud) · 139.8 bpm · 12.02s · 14 cuts/0 moshed · 10994 KB
+- alien · Loreen - Tattoo (SCHLASS & RYX Schranz Edit) (soundcloud) · 159.2 bpm · 15.07s · 20 cuts/5 moshed · 12378 KB
+- black · On the floor hardtek x Concorde plane (soundcloud) · 116.2 bpm · 18.58s · 16 cuts/3 moshed · 16619 KB
+- mound · Drop The Pressure (Malugi Edit) (soundcloud) · 146.8 bpm · 17.99s · 18 cuts/3 moshed · 16285 KB
 
 ## skipped
-- scene: no track (soundcloud:no candidates; soundcloud:no candidates)
-- scene: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- sigil: no track (soundcloud:ERROR: [soundcloud] microsoft-gio/nikolina-i-loved-you-once: Unable to download JSON metadata: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>); soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- drone: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- aero: no track (soundcloud:ERROR: [soundcloud] ostgutton-official/phase-fatale-reverse-fall: Unable to download JSON metadata: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>); soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- drain: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- digi: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- witch: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- y2k: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- mound: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- opium: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- goth: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- drone: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
