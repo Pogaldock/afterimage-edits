@@ -1,26 +1,26 @@
-# montage — 2026-12-25 19:01 UTC
+# montage — 2026-12-26 01:53 UTC
 
 
 ## made (11, 174 on the site)
-- sigil · [UNRELEASED] Kyle Starkey - The Way It Is (soundcloud) · 142.8 bpm · 11.77s · 11 cuts/1 moshed · 9910 KB
-- free · Basswell & Onlynumbers - Lunar (soundcloud) · 153.2 bpm · 12.53s · 11 cuts/1 moshed · 11519 KB
-- free · Shlømo & Vortek's - Dam Dam Dam (soundcloud) · 158.0 bpm · 16.71s · 19 cuts/0 moshed · 15299 KB
-- riot · SKEPTA X FIONN CURRAN (soundcloud) · 142.8 bpm · 15.13s · 11 cuts/1 moshed · 13739 KB
-- digi · Holy Priest & Krowdexx - Bass Powah (soundcloud) · 159.2 bpm · 12.06s · 13 cuts/4 moshed · 9045 KB
-- alien · Funk Tribu - Hold On (Extended Mix) (soundcloud) · 144.8 bpm · 14.92s · 12 cuts/0 moshed · 13388 KB
-- riot · Robbe, Seeko, New Beat Order, KROMA - Bubblegum Bitch (soundcloud) · 180.0 bpm · 14.67s · 22 cuts/1 moshed · 13251 KB
-- psych · Rollercoaster - Ewan McVicar and DART (Unreleased- As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 15.46s · 12 cuts/2 moshed · 14114 KB
-- death · Fionn Curran - Give Me Luv (Reboot Records IRE) (soundcloud) · 134.2 bpm · 16.09s · 13 cuts/3 moshed · 14554 KB
-- black · Sara Landry - GIRLBOSS (soundcloud) · 159.2 bpm · 10.55s · 8 cuts/4 moshed · 9665 KB
-- vapor · YDWT (soundcloud) · 159.2 bpm · 13.56s · 12 cuts/4 moshed · 12398 KB
+- free · KI/KI & Marlon Hoffstadt - Losing Control (soundcloud) · 147.8 bpm · 14.62s · 12 cuts/4 moshed · 11114 KB
+- hyper · The Way It Is (ft. Lisa Moorish) (soundcloud) · 144.8 bpm · 14.92s · 13 cuts/2 moshed · 13732 KB
+- factory · SLAVA FUNK! 2.0 (soundcloud) · 138.8 bpm · 17.3s · 17 cuts/3 moshed · 15730 KB
+- goth · Mischluft - New Funk (soundcloud) · 145.8 bpm · 11.53s · 11 cuts/0 moshed · 10703 KB
+- riot · Cloudy f2f Nikolina Allein (soundcloud) · 158.0 bpm · 15.19s · 20 cuts/1 moshed · 12964 KB
+- punk · Me gustas tu (Funk Tribu Edit) (soundcloud) · 145.8 bpm · 14.82s · 12 cuts/1 moshed · 13611 KB
+- aero · The Prodigy - No Good (Marlon Hoffstadt's Rave Revival) (soundcloud) · 150.0 bpm · 12.8s · 17 cuts/1 moshed · 11747 KB
+- y2k · Symmetrik x BL3SS - We Don’t Have To (Clothes Off) (feat. Grace Bridie) OUT NOW ON ALL PLATFORMS (soundcloud) · 144.8 bpm · 14.92s · 12 cuts/4 moshed · 13641 KB
+- mound · SLAVA FUNK! (soundcloud) · 138.0 bpm · 19.13s · 20 cuts/4 moshed · 17299 KB
+- scene · BODY HEAT (soundcloud) · 131.8 bpm · 14.57s · 14 cuts/2 moshed · 11745 KB
+- vapor · Won't Look Back (Malugi's Hardcore Happiness Edit) (soundcloud) · 141.8 bpm · 15.24s · 16 cuts/3 moshed · 13791 KB
 
 ## skipped
-- opium: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- digi: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - punk: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - drone: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- mound: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- alien: no track (soundcloud:ERROR: [soundcloud] interplanetary-criminal/lola: Unable to download JSON metadata: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>); soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- techno: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- death: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- drain: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- scene: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
