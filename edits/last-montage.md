@@ -1,29 +1,26 @@
-# montage — 2026-12-26 17:54 UTC
+# montage — 2026-12-26 22:18 UTC
 
 
-## made (14, 174 on the site)
-- digi · KI/KI & Marlon Hoffstadt - Losing Control (soundcloud) · 147.8 bpm · 17.87s · 18 cuts/1 moshed · 16100 KB
-- hyper · Anyma, Argy, Son Of Son - Voices in My Head (Amelie Lens Remix) (soundcloud) · 139.8 bpm · 15.46s · 17 cuts/3 moshed · 11920 KB
-- death · Basswell & Onlynumbers - Lunar (soundcloud) · 153.2 bpm · 15.66s · 19 cuts/4 moshed · 14225 KB
-- riot · Want My Love (soundcloud) · 142.8 bpm · 18.49s · 18 cuts/4 moshed · 15059 KB
-- scene · skinny love (soundcloud) · 127.8 bpm · 16.91s · 12 cuts/2 moshed · 15369 KB
-- psych · R 2 ME (soundcloud) · 183.0 bpm · 10.49s · 11 cuts/3 moshed · 9879 KB
-- mound · Basswell & Onlynumbers - Fusion (soundcloud) · 150.0 bpm · 11.2s · 11 cuts/4 moshed · 10238 KB
-- riot · Funk Tribu - Hold On (Extended Mix) (soundcloud) · 144.8 bpm · 14.92s · 16 cuts/0 moshed · 13596 KB
-- free · Rollercoaster - Ewan McVicar and DART (Unreleased- As Played At Creamfields 2026) (soundcloud) · 139.8 bpm · 18.89s · 16 cuts/2 moshed · 14820 KB
-- opium · Rollercoaster - DART and Ewan McVicar (Unreleased) *BEST QUALITY* (soundcloud) · 139.8 bpm · 18.89s · 17 cuts/2 moshed · 17084 KB
-- witch · SPFDJ - The Hot In Psychotic (soundcloud) · 146.8 bpm · 14.72s · 19 cuts/4 moshed · 13392 KB
-- free · SLAVA FUNK! (soundcloud) · 138.0 bpm · 15.65s · 15 cuts/3 moshed · 14163 KB
-- black · BODY HEAT (soundcloud) · 131.8 bpm · 18.22s · 16 cuts/2 moshed · 16420 KB
-- hyper · MIRA PA YA (soundcloud) · 159.2 bpm · 10.55s · 7 cuts/2 moshed · 9855 KB
+## made (11, 174 on the site)
+- digital · B1. Ancient Methods - Seers Turned To Voyeurs (soundcloud) · 127.0 bpm · 17.01s · 14 cuts/3 moshed · 15307 KB
+- robot · Dead Prez - Hip Hop ( Acid Rats Hard Trance edit ) (soundcloud) · 158.0 bpm · 12.15s · 15 cuts/2 moshed · 11272 KB
+- factory · KETTAMA - It Gets Better (Forever Mix) (Steel City Dance Discs) (soundcloud) · 139.8 bpm · 18.89s · 20 cuts/1 moshed · 16916 KB
+- sigil · BAD BUNNY - CAFE CON RON (NO ROMEO SCHRANZ EDIT) [FREE DL] (soundcloud) · 159.2 bpm · 15.07s · 17 cuts/0 moshed · 13707 KB
+- psych · Una Hora Más (soundcloud) · 150.0 bpm · 17.6s · 23 cuts/2 moshed · 15911 KB
+- techno · KETTAMA & Ewan McVicar - Take Me Away (Unreleased) (soundcloud) · 138.8 bpm · 12.11s · 12 cuts/1 moshed · 7394 KB
+- digi · Charlotte de Witte feat. Comma Dee - The Heads That Know (Original Mix) (soundcloud) · 138.0 bpm · 19.13s · 16 cuts/5 moshed · 17257 KB
+- black · ❤️‍🔥🦖 MDEMIXXE 2025 ACID + HARD TECHNO MIX: YÅ - Come On Venoms (soundcloud) · 180.0 bpm · 9.33s · 12 cuts/4 moshed · 6749 KB
+- war · Fionn Curran - Give Me Luv (Reboot Records IRE) (soundcloud) · 134.2 bpm · 16.09s · 13 cuts/2 moshed · 14257 KB
+- vapor · Sara Landry - GIRLBOSS (soundcloud) · 159.2 bpm · 15.07s · 14 cuts/3 moshed · 13731 KB
+- punk · PUSH UP x RAVE MOZART: HARD PSY/TECHNO MASHUP (soundcloud) · 159.2 bpm · 12.06s · 12 cuts/0 moshed · 10837 KB
 
 ## skipped
-- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- digi: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- punk: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- vapor: no track (soundcloud:ERROR: [soundcloud] dave-the-drummer/cinquedea-no-love-dave-the-drummer-remix-preview: Unable to download JSON metadata: HTTP Error 403: Forbidden (caused by <HTTPError 403: Forbidden>); soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- tech: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-
-## errors
-- publish: HTTPError: 503 Server Error: Service Unavailable for url: https://atlas.symbiozefpv.com/api/atlas/cur/obj?o=atlas%2Fstatic-947.tar
+- psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- weird: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- black: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- aero: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- witch: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
