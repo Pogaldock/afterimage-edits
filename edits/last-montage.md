@@ -1,26 +1,26 @@
-# montage — 2026-12-26 22:18 UTC
+# montage — 2026-12-27 06:13 UTC
 
 
-## made (11, 174 on the site)
-- digital · B1. Ancient Methods - Seers Turned To Voyeurs (soundcloud) · 127.0 bpm · 17.01s · 14 cuts/3 moshed · 15307 KB
-- robot · Dead Prez - Hip Hop ( Acid Rats Hard Trance edit ) (soundcloud) · 158.0 bpm · 12.15s · 15 cuts/2 moshed · 11272 KB
-- factory · KETTAMA - It Gets Better (Forever Mix) (Steel City Dance Discs) (soundcloud) · 139.8 bpm · 18.89s · 20 cuts/1 moshed · 16916 KB
-- sigil · BAD BUNNY - CAFE CON RON (NO ROMEO SCHRANZ EDIT) [FREE DL] (soundcloud) · 159.2 bpm · 15.07s · 17 cuts/0 moshed · 13707 KB
-- psych · Una Hora Más (soundcloud) · 150.0 bpm · 17.6s · 23 cuts/2 moshed · 15911 KB
-- techno · KETTAMA & Ewan McVicar - Take Me Away (Unreleased) (soundcloud) · 138.8 bpm · 12.11s · 12 cuts/1 moshed · 7394 KB
-- digi · Charlotte de Witte feat. Comma Dee - The Heads That Know (Original Mix) (soundcloud) · 138.0 bpm · 19.13s · 16 cuts/5 moshed · 17257 KB
-- black · ❤️‍🔥🦖 MDEMIXXE 2025 ACID + HARD TECHNO MIX: YÅ - Come On Venoms (soundcloud) · 180.0 bpm · 9.33s · 12 cuts/4 moshed · 6749 KB
-- war · Fionn Curran - Give Me Luv (Reboot Records IRE) (soundcloud) · 134.2 bpm · 16.09s · 13 cuts/2 moshed · 14257 KB
-- vapor · Sara Landry - GIRLBOSS (soundcloud) · 159.2 bpm · 15.07s · 14 cuts/3 moshed · 13731 KB
-- punk · PUSH UP x RAVE MOZART: HARD PSY/TECHNO MASHUP (soundcloud) · 159.2 bpm · 12.06s · 12 cuts/0 moshed · 10837 KB
+## made (13, 174 on the site)
+- robot · KI/KI & Marlon Hoffstadt - Losing Control (soundcloud) · 147.8 bpm · 16.24s · 18 cuts/1 moshed · 14710 KB
+- aero · Hardtek disorder (soundcloud) · 169.5 bpm · 14.16s · 17 cuts/2 moshed · 12992 KB
+- scene · Want My Love (soundcloud) · 142.8 bpm · 16.81s · 14 cuts/0 moshed · 14941 KB
+- punk · Kyle Starkey, Kara Okay – I Believe [TNT038] (soundcloud) · 142.8 bpm · 16.81s · 15 cuts/4 moshed · 15252 KB
+- free · PACK GONX EDIT MASHUP  ( PSY - TECHNO - VINA ) (soundcloud) · 139.8 bpm · 15.46s · 14 cuts/3 moshed · 13888 KB
+- vapor · Lola (soundcloud) · 133.5 bpm · 16.18s · 13 cuts/4 moshed · 14746 KB
+- alien · Acid (soundcloud) · 150.0 bpm · 14.4s · 20 cuts/1 moshed · 13089 KB
+- drain · Krowdexx & Dimitri K - IN ANOTHER LIFE (soundcloud) · 132.8 bpm · 16.27s · 16 cuts/4 moshed · 14814 KB
+- robot · Dimitri K, The Dark Horror, Kili, KEMAL, MC Robs - Sacrifice Day (Sacrifice Day 2026 anthem) (soundcloud) · 169.5 bpm · 14.16s · 14 cuts/3 moshed · 12832 KB
+- y2k · RYX - Alles Brennt (Nachtigaller Remix) (soundcloud) · 154.5 bpm · 12.43s · 17 cuts/2 moshed · 11453 KB
+- free · Gaskin x Ben Hemsley - If your girl only knew (soundcloud) · 132.8 bpm · 16.27s · 12 cuts/0 moshed · 14965 KB
+- riot · Won't Look Back (Malugi's Hardcore Happiness Edit) (soundcloud) · 141.8 bpm · 18.62s · 18 cuts/1 moshed · 16933 KB
+- drain · ARTBAT, KAS:ST & Losless - Pull Out (Original Mix) (soundcloud) · 127.8 bpm · 18.79s · 17 cuts/5 moshed · 11349 KB
 
 ## skipped
-- digi: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- death: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- alien: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
 - free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- weird: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- black: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- aero: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- robot: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- hyper: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
-- witch: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- free: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- psych: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- techno: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
+- sigil: no track (soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates; soundcloud:no candidates)
